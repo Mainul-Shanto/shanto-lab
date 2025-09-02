@@ -1,0 +1,57 @@
+/* Body background */
+body {
+  background-image: url('../images/image.png'); /* you can use any image as background */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Paragraph styling */
+p {
+  background-color: rgb(252, 224, 190);
+  font-family: 'Times New Roman', Times, serif;
+  color: brown;
+  text-align: justify;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 15px;
+}
+
+/* Highlighted abbreviation (WHO) */
+abbr.highlight {
+  color: rgba(13, 5, 152, 0.7);
+  font-weight: bold;
+  cursor: help;
+}
+
+/* Links */
+a:link {
+  color: green;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  float: right;
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+  margin: 10px;
+}

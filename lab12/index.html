@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Viewer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrapper {
+      max-width: 350px;
+      text-align: center;
+    }
+
+    #imageId {
+      border-radius: 10px;
+      margin-top: 15px;
+      transition: all 0.5s ease;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    .button-container button {
+      transition: transform 0.2s;
+    }
+
+    .button-container button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <h3 class="text-center">Image Viewer</h3>
+
+    <div class="button-container mt-3 d-flex justify-content-between">
+      <button id="prevBtn" class="btn btn-primary" style="flex:1; margin:0 5px;">Previous</button>
+      <button id="currBtn" class="btn btn-success" style="flex:1; margin:0 5px;">Current</button>
+      <button id="nextBtn" class="btn btn-secondary" style="flex:1; margin:0 5px;">Next</button>
+    </div>
+
+    <img id="imageId" src="images/home.png" alt="Current Image" class="mt-3">
+    <div class="caption" id="captionId">Current Image</div>
+
+    <div class="mt-3">
+      <button id="startBtn" class="btn btn-warning btn-sm">Start Slideshow</button>
+      <button id="stopBtn" class="btn btn-danger btn-sm">Stop Slideshow</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

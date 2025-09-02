@@ -1,0 +1,115 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+    color: #1f3c88;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+    background-color: #a0e7e5;
+    border: 1px solid #1f7a8c;
+    width: 60%;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background-color: #1f7a8c;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    background-color: #e0f7f4;
+    color: #1f3c88;
+    padding: 10px;
+}
+
+tr:nth-child(even) td {
+    background-color: #c0f0ec;
+}
+
+/* Div boxes */
+.test {
+    background-color: #e4f7fe;
+    border: 2px solid #000000;
+    border-radius: 15px;
+    color: #333;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+#myspan {
+    color: #0e0404;
+    font-weight: bold;
+}
+
+/* Iframe */
+iframe.center {
+    display: block;
+    margin: 40px auto;
+    border: 2px solid #1f7a8c;
+    border-radius: 10px;
+    max-width: 90%;
+}
+
+/* Form */
+form {
+    background: #dff6f0;
+    padding: 20px;
+    width: 60%;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #1f3c88;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #1f7a8c;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input[type="submit"] {
+    background: #ff9f1c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background: #ff6b6b;
+}
+
+/* Abbreviation highlight */
+abbr.highlight {
+    color: rgba(0, 54, 52, 0.7);
+    font-weight: bold;
+    cursor: help;
+}

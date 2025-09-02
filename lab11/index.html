@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Object & DOM Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+
+    p,
+    h3 {
+      margin: 10px 0;
+    }
+
+    .highlight {
+      color: red;
+      font-weight: bold;
+    }
+
+    .container {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    li {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    button {
+      background-color: rgb(158, 192, 228);
+      height: 30px;
+      border-radius: 10px;
+      color: white;
+      border: none;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+
+    #output {
+      margin-top: 20px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <p id="header1">This is my HTML page.</p>
+
+    <h3>Header3 - First Text</h3>
+    <h3>Header3 - Second Text</h3>
+
+    <p class="header2">This is my HTML page for class element.
+      <a href="#">Tea</a>
+    </p>
+
+    <p class="header3">This is my header 3 Tag
+      <li><a href="#">Coffee</a></li>
+    </p>
+
+    <p class="header3">This is my header 4 Tag</p>
+
+    <div class="my-div">
+      <a href="#">Contact</a>
+    </div>
+
+    <button id="changeTextBtn">Change Header Text</button>
+    <button id="highlightCoursesBtn">Highlight Courses</button>
+  </div>
+
+  <!-- Output container -->
+  <div id="output"></div>
+
+  <script src="js/index.js"></script>
+</body>
+
+</html>
